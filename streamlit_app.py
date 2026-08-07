@@ -107,9 +107,9 @@ def main():
     apply_styles()
 
     st.markdown("<div class='card'>", unsafe_allow_html=True)
-    st.markdown("<h1>Music Genre Predictor</h1>", unsafe_allow_html=True)
+    st.markdown("<h1>Static Music Genre Predictor</h1>", unsafe_allow_html=True)
     st.markdown(
-        "<p style='color:#cbd5e1; font-size:1rem;'>Use tempo, energy, danceability, and acousticness to predict the likely music genre.</p>",
+        "<p style='color:#cbd5e1; font-size:1rem;'>This static-style page uses a pre-trained KNN model to predict the music genre from feature sliders.</p>",
         unsafe_allow_html=True,
     )
     st.markdown("</div>", unsafe_allow_html=True)
